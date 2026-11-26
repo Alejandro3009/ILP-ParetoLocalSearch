@@ -285,6 +285,7 @@ def MultiPointParetoSearch(initialState, instance, movementOperator, solver, lex
     # 1. Inicialización y obtencion de parametros
     nonDominatedPoints = []
     aux, solverTime, solverStats = calculateFitnessParallel(instance, initialState, solver, max_workers=maxWorkers, alphaValue=alpha, lexPoints=lexPoints)
+    print(f"Cantidad de puntos despues del fitness {len(aux)}")
     nonDominatedPoints.extend(aux)
 
     for point in nonDominatedPoints:

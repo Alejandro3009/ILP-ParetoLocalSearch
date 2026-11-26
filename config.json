@@ -1,5 +1,5 @@
 {
-  "numExperiments": 1,
+  "numExperiments": 30,
   "k": 1.28,
   "th": 1000,
   "plsParams": {
@@ -12,7 +12,7 @@
     "maxWorkers": 15,
     "alpha": 0.5,
     "fixListSize": 0.8,
-    "solver": "knitro",
+    "solver": "gurobi",
     "relaxedGeneration": true,
     "operators": {
       "initialization": "random",
@@ -24,9 +24,6 @@
     }
   },
   "instances": [
-    "20x10-0",
-    "20x10-1",
-    "20x10-3",
-    "20x10-5"
+    "20x10-0"
   ]
 }
